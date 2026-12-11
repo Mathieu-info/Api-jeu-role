@@ -1,19 +1,20 @@
-import Events.Encounters;
+// import Events.Encounters;
 import entities.attacks.AttackResult;
 import entities.creatures.Enemy;
 import entities.creatures.enemytypes.Goblin;
 import entities.creatures.enemytypes.Orc;
 import entities.creatures.enemytypes.Troll;
+import general.Initiative;
 import general.Level;
 
 public class Main {
 
 	public static void main(String[] args) {
-		Goblin goblin = new Goblin(new Level(3));
-		Orc orc = new Orc(new Level(2));
-		Troll troll = new Troll(new Level(1));
+		Goblin goblin = new Goblin();
+		Orc orc = new Orc();
+		Troll troll = new Troll();
 
-        Encounters encounter = new Encounters();
+		Encounters encounter = new Encounters();
 
 		Enemy[] enemies = { goblin, orc, troll };
 
@@ -35,6 +36,7 @@ public class Main {
 			//System.out.println();
 		}
 
-        encounter.randomEncounter();
+		// Encounters is handled by teammates' event module; intentionally not exercised here.
+		// encounter.randomEncounter();
 	}
 }
