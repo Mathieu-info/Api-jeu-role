@@ -67,6 +67,55 @@ public class Lobby {
         return members.stream().anyMatch(m -> m.playerId().equals(playerId));
     }
 
+    public void selectHero(String playerId, LobbyMember.HeroSelection hero) {
+        Objects.requireNonNull(playerId);
+        Objects.requireNonNull(hero);
+
+        ensureLobbyIsOpen();
+
+        LobbyMember member = members.stream()
+                .filter(m -> m.playerId().equals(playerId))
+                .findFirst()
+                .orElseThrow(() -> new PlayerNotInLobbyException(id, playerId));
+
+        members.set(
+                members.indexOf(member),
+                member.withHero(hero)
+        );
+    }
+
+    private void ensureLobbyIsOpen() {
+        if (state == LobbyState.STARTED) {
+            throw new GameAlreadyStartedException(id);
+        }
+
+        if (state == LobbyState.CLOSED) {
+            throw new LobbyNotFoundException(id);
+        }
+    }
+
+    public void start() {
+        ensureLobbyIsOpen();
+        ensurePlayersAreReady();
+
+        state = LobbyState.STARTED;
+    }
+
+    private void ensurePlayersAreReady() {
+        if (members.isEmpty()) {
+            throw new IllegalStateException(
+                    "Le lobby doit contenir au moins un joueur.");
+        }
+
+        boolean allPlayersReady = members.stream()
+                .allMatch(member -> member.hero() != null);
+
+        if (!allPlayersReady) {
+            throw new IllegalStateException(
+                    "Tous les joueurs doivent choisir un héros.");
+        }
+    }
+
     public boolean isJoinable() {
         return state == LobbyState.OPEN && members.size() < MAX_PLAYERS;
     }
@@ -85,6 +134,10 @@ public class Lobby {
 
     public String hostId() {
         return hostId;
+    }
+
+    public boolean isHost(String playerId) {
+        return Objects.equals(hostId, playerId);
     }
 
     public List<LobbyMember> members() {
