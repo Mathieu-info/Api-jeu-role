@@ -7,5 +7,7 @@
     </content>
     <orderEntry type="inheritedJdk" />
     <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="library" name="glassfish.jersey.containers.container.grizzly2.http" level="project" />
+    <orderEntry type="library" name="glassfish.jersey.media.json.jackson" level="project" />
   </component>
 </module>
