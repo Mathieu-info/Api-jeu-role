@@ -6,7 +6,6 @@ import jakarta.ws.rs.ext.ExceptionMapper;
 import jakarta.ws.rs.ext.Provider;
 import jeuderole.hero.domain.exception.HeroNotFoundException;
 
-/** API — ÉTAPE 2-E : héros introuvable -> 404. */
 @Provider
 public class HeroNotFoundExceptionMapper implements ExceptionMapper<HeroNotFoundException> {
 

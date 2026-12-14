@@ -10,7 +10,6 @@ import jeuderole.hero.domain.Level;
 import jeuderole.hero.domain.MagicPoints;
 import jeuderole.hero.domain.PlayerId;
 
-/** INFRASTRUCTURE — traduit entre le domaine et le modèle de persistance, dans les DEUX sens. */
 public class HeroPersistenceMapper {
 
     public HeroPersistenceModel toPersistence(Hero hero) {
@@ -27,10 +26,6 @@ public class HeroPersistenceMapper {
                 hero.magicPoints().max());
     }
 
-    /**
-     * RÉHYDRATATION : on reconstruit le héros avec son identité D'ORIGINE, SANS passer par la
-     * HeroFactory (ce héros existe déjà ; on ne le crée pas).
-     */
     public Hero toDomain(HeroPersistenceModel model) {
         return new Hero(
                 new HeroId(model.id()),

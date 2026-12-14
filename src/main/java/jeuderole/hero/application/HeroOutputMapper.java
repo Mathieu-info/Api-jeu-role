@@ -2,7 +2,6 @@ package jeuderole.hero.application;
 
 import jeuderole.hero.domain.Hero;
 
-/** APPLICATION — traduit l'agrégat en sortie : on extrait les valeurs en types simples. */
 public class HeroOutputMapper {
 
     public HeroOutput toOutput(Hero hero) {

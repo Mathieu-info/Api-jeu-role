@@ -1,6 +1,5 @@
 package jeuderole.hero.domain.exception;
 
-/** DOMAINE — règle brisée : un nom de héros ne contient que des lettres et des espaces simples. */
 public class InvalidHeroNameException extends HeroException {
 
     public InvalidHeroNameException(String name) {

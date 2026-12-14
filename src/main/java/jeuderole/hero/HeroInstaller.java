@@ -15,15 +15,9 @@ import jeuderole.hero.domain.HeroRepository;
 import jeuderole.hero.infrastructure.HeroPersistenceMapper;
 import jeuderole.hero.infrastructure.InMemoryHeroRepository;
 
-/**
- * DÉMARRAGE — INSTALLER de la fonctionnalité "héros" : seule classe qui connaît toutes les
- * couches du module, pour les brancher ensemble (de l'intérieur vers l'extérieur).
- */
 public class HeroInstaller {
 
     public void install(ResourceConfig resourceConfig) {
-        // INFRASTRUCTURE — on choisit l'implémentation du port (une seule ligne à changer pour
-        // passer à une vraie base de données).
         HeroRepository heroRepository = new InMemoryHeroRepository(new HeroPersistenceMapper());
 
         // APPLICATION

@@ -1,8 +1,5 @@
 package jeuderole.hero.domain.exception;
 
-/**
- * DOMAINE — règles brisées sur les points de vie. Chaque règle a sa FACTORY METHOD au nom parlant.
- */
 public class InvalidHealthException extends HeroException {
 
     private InvalidHealthException(String message) {

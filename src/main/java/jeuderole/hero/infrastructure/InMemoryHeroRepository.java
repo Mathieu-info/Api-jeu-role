@@ -8,12 +8,6 @@ import jeuderole.hero.domain.HeroName;
 import jeuderole.hero.domain.HeroRepository;
 import jeuderole.hero.domain.exception.HeroNotFoundException;
 
-/**
- * INFRASTRUCTURE — ADAPTATEUR de persistance en mémoire (implémente le port du domaine).
- *
- * <p>On ne stocke jamais le domaine directement : domaine -> modèle de persistance à l'écriture,
- * RÉHYDRATATION à la lecture. Les données disparaissent à l'arrêt du serveur.
- */
 public class InMemoryHeroRepository implements HeroRepository {
 
     private final Map<String, HeroPersistenceModel> heroes = new ConcurrentHashMap<>();

@@ -6,7 +6,6 @@ import jakarta.ws.rs.ext.ExceptionMapper;
 import jakarta.ws.rs.ext.Provider;
 import jeuderole.hero.domain.exception.AlreadyUsedHeroNameException;
 
-/** API — ÉTAPE 1-E : nom déjà pris -> 409 Conflict (le nom est valide, mais en conflit avec un héros existant). */
 @Provider
 public class AlreadyUsedHeroNameExceptionMapper implements ExceptionMapper<AlreadyUsedHeroNameException> {
 

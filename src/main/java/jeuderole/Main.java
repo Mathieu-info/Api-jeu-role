@@ -4,7 +4,6 @@ import java.net.URI;
 import org.glassfish.jersey.grizzly2.httpserver.GrizzlyHttpServerFactory;
 import jeuderole.config.ApplicationContext;
 
-/** DÉMARRAGE — point d'entrée : démarre le serveur HTTP, sans aucune logique d'affaires. */
 public class Main {
 
     private static final String DEFAULT_PORT = "8080";

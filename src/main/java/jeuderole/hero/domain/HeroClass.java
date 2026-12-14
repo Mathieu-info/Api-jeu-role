@@ -4,12 +4,6 @@ import java.util.Arrays;
 import java.util.List;
 import jeuderole.hero.domain.exception.InvalidHeroClassException;
 
-/**
- * DOMAINE — la classe du héros (Guerrier, Rôdeur, Mage, Clerc).
- *
- * <p>Un ENUM remplace le gros if/else sur des String de l'ancien HeroClass : ajouter une classe =
- * ajouter UNE ligne ici. Le libellé (label) est celui que le client envoie dans le JSON.
- */
 public enum HeroClass {
     GUERRIER("Guerrier", 12, 0, "Force", List.of("Épée longue", "Armure de mailles")),
     RODEUR("Rôdeur", 10, 0, "Dextérité", List.of("Arc", "Armure de cuir")),
@@ -30,7 +24,6 @@ public enum HeroClass {
         this.equipment = equipment;
     }
 
-    /** FACTORY METHOD : "Guerrier" -> GUERRIER ; libellé inconnu -> règle brisée. */
     public static HeroClass fromLabel(String label) {
         return Arrays.stream(values())
                 .filter(heroClass -> heroClass.label.equals(label))
