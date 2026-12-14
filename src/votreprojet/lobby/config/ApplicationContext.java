@@ -2,6 +2,7 @@ package votreprojet.lobby.config;
 
 import org.glassfish.jersey.jackson.JacksonFeature;
 import org.glassfish.jersey.server.ResourceConfig;
+import org.glassfish.jersey.server.ServerProperties;
 import votreprojet.lobby.lobby.LobbyInstaller;
 // import votreprojet.player.PlayerInstaller; // Décommentez lorsque vous aurez votre module Player
 
@@ -21,7 +22,7 @@ public final class ApplicationContext {
     }
 
     public static ResourceConfig createResourceConfig() {
-        ResourceConfig resourceConfig = new ResourceConfig();
+        ResourceConfig resourceConfig = new ResourceConfig().property(ServerProperties.BV_SEND_ERROR_IN_RESPONSE, true);
 
         // 1. Configuration globale HTTP / JSON (Jackson pour sérialiser/désérialiser les DTOs)
         resourceConfig.register(JacksonFeature.class);
