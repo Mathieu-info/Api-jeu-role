@@ -9,6 +9,5 @@
     <orderEntry type="sourceFolder" forTests="false" />
     <orderEntry type="library" name="glassfish.jersey.containers.container.grizzly2.http" level="project" />
     <orderEntry type="library" name="glassfish.jersey.media.json.jackson" level="project" />
-    <orderEntry type="library" name="glassfish.jersey.inject.hk2" level="project" />
   </component>
 </module>
