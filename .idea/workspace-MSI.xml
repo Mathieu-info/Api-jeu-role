@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8c2c4754-41f8-4f57-a58c-cd7a6bfeddb8" name="Changes" comment="Classe Encounters.jaca">
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lobbies/application/CreateLobbyCommand.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lobbies/domain/Lobby.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lobbies/domain/LobbyPlayerHeroInfo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lobbies/domain/LobbyState.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/lobbies/domain/exceptions/AlreadyInLobbyException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/lobby/lobby.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="SET_USER_NAME_GLOBALLY" value="false" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {}
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Mathieu-info/Api-jeu-role.git&quot;,
+    &quot;accountId&quot;: &quot;0f5cbfa9-a7fe-437d-8e9a-85e2c06122fd&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="3JkJpApZnnlK3oXW2Hm5Cnue6Gm" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;lobby&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/6243568/OneDrive - Cégep Marie-Victorin/Documents/4_Automne/Projet/Api-jeu-role&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.editor&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="8c2c4754-41f8-4f57-a58c-cd7a6bfeddb8" name="Changes" comment="" />
+      <created>1790199313453</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1790199313453</updated>
+      <workItem from="1790199324047" duration="6473000" />
+      <workItem from="1790280954190" duration="1763000" />
+      <workItem from="1790282858208" duration="4647000" />
+      <workItem from="1790353427796" duration="2221000" />
+      <workItem from="1790355673718" duration="4000" />
+      <workItem from="1796765223974" duration="35000" />
+      <workItem from="1796766197463" duration="5464000" />
+      <workItem from="1796777500195" duration="4000" />
+    </task>
+    <task id="LOCAL-00001" summary="Test rencontre ennemie">
+      <option name="closed" value="true" />
+      <created>1790210499040</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1790210499040</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Classe Encounters.jaca">
+      <option name="closed" value="true" />
+      <created>1790355103340</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1790355103340</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Test rencontre ennemie" />
+    <MESSAGE value="Classe Encounters.jaca" />
+    <option name="LAST_COMMIT_MESSAGE" value="Classe Encounters.jaca" />
+  </component>
+</project>
