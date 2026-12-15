@@ -1,0 +1,44 @@
+### Cas 1 — créer un héros -> 201 + Location
+POST http://localhost:8080/heroes
+Player: joueur-1
+Content-Type: application/json
+
+{ "name": "Aragorn", "heroClass": "Guerrier" }
+
+> {% client.global.set("heroId", response.headers.valueOf("Location").split("/").pop()); %}
+
+### Cas 2 — consulter le héros -> 200
+GET http://localhost:8080/heroes/{{heroId}}
+Player: joueur-1
+
+### Erreur 404 — un autre joueur consulte ce héros
+GET http://localhost:8080/heroes/{{heroId}}
+Player: joueur-2
+
+### Erreur 400 — champ "heroClass" absent (schéma)
+POST http://localhost:8080/heroes
+Player: joueur-1
+Content-Type: application/json
+
+{ "name": "Legolas" }
+
+### Erreur 422 — classe inexistante (règle d'affaires)
+POST http://localhost:8080/heroes
+Player: joueur-1
+Content-Type: application/json
+
+{ "name": "Legolas", "heroClass": "Pirate" }
+
+### Erreur 422 — nom invalide (chiffres)
+POST http://localhost:8080/heroes
+Player: joueur-1
+Content-Type: application/json
+
+{ "name": "Legolas2", "heroClass": "Rôdeur" }
+
+### Erreur 409 — nom déjà pris (réexécuter le cas 1)
+POST http://localhost:8080/heroes
+Player: joueur-2
+Content-Type: application/json
+
+{ "name": "Aragorn", "heroClass": "Mage" }
