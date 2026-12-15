@@ -4,6 +4,7 @@ import org.glassfish.jersey.jackson.JacksonFeature;
 import org.glassfish.jersey.server.ResourceConfig;
 import org.glassfish.jersey.server.ServerProperties;
 import votreprojet.lobby.lobby.LobbyInstaller;
+//import jeuderole.hero.HeroInstaller;
 // import votreprojet.player.PlayerInstaller; // Décommentez lorsque vous aurez votre module Player
 
 /**
@@ -32,6 +33,7 @@ public final class ApplicationContext {
         LobbyInstaller lobbyInstaller = new LobbyInstaller();
 
         // 3. Installation des routes et des mappers d'erreurs dans Jersey
+        //new HeroInstaller().install(resourceConfig);
         // playerInstaller.install(resourceConfig);
         lobbyInstaller.install(resourceConfig);
 
