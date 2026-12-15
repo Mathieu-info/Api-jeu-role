@@ -6,9 +6,11 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
-        <module name="api-jeu-role" />
         <module name="jeuderole" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="api-jeu-role" target="21" />
+    </bytecodeTargetLevel>
   </component>
 </project>
