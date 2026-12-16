@@ -2,7 +2,7 @@ package jeuderole.player.domain;
 
 import java.util.Locale;
 import java.util.regex.Pattern;
-import jeurole.player.domain.exception.InvalidPseudonymException;
+import jeuderole.player.domain.exception.InvalidPseudonymException;
 
 public record Pseudonym(String value) {
 
