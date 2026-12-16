@@ -1,19 +1,19 @@
 package jeuderole.game.infrastructure;
 
 import java.util.List;
-import jeurole.game.domain.AttackReport;
-import jeurole.game.domain.GameId;
-import jeurole.game.domain.HeroGateway;
-import jeurole.game.domain.HeroId;
-import jeurole.game.domain.HeroView;
-import jeurole.game.domain.PlayerId;
-import jeurole.hero.application.AssignHeroesToGameCommand;
-import jeurole.hero.application.AssignHeroesToGameUseCase;
-import jeurole.hero.application.AttackHeroCommand;
-import jeurole.hero.application.AttackHeroUseCase;
-import jeurole.hero.application.AttackOutput;
-import jeurole.hero.application.GetHeroesPublicUseCase;
-import jeurole.hero.application.ReleaseHeroesFromGameUseCase;
+import jeuderole.game.domain.AttackReport;
+import jeuderole.game.domain.GameId;
+import jeuderole.game.domain.HeroGateway;
+import jeuderole.game.domain.HeroId;
+import jeuderole.game.domain.HeroView;
+import jeuderole.game.domain.PlayerId;
+import jeuderole.hero.application.AssignHeroesToGameCommand;
+import jeuderole.hero.application.AssignHeroesToGameUseCase;
+import jeuderole.hero.application.AttackHeroCommand;
+import jeuderole.hero.application.AttackHeroUseCase;
+import jeuderole.hero.application.AttackOutput;
+import jeuderole.hero.application.GetHeroesPublicUseCase;
+import jeuderole.hero.application.ReleaseHeroesFromGameUseCase;
 
 public class HeroModuleGateway implements HeroGateway {
 
