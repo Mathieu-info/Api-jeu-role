@@ -1,4 +1,4 @@
-package Events;
+package jeuderole.Events;
 
 public class Encounters {
     public static String[] encounters = {"Patrouille gobeline", "Campement orc", "Antre du Troll"};

@@ -2,10 +2,10 @@ package jeuderole.game.infrastructure;
 
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
-import jeurole.game.domain.Game;
-import jeurole.game.domain.GameId;
-import jeurole.game.domain.GameRepository;
-import jeurole.game.domain.exception.GameNotFoundException;
+import jeuderole.game.domain.Game;
+import jeuderole.game.domain.GameId;
+import jeuderole.game.domain.GameRepository;
+import jeuderole.game.domain.exception.GameNotFoundException;
 
 public class InMemoryGameRepository implements GameRepository {
 
